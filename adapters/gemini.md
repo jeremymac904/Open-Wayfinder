@@ -1,8 +1,10 @@
 # Gemini setup
 
-Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
 
 ## Use a Skill for personal accounts
+
+Share skills from the web app and check access to each included file. A downloaded skill ZIP omits linked Drive files and notebooks. A skill with a notebook attached cannot currently be shared. [Skill sharing and downloads](https://support.google.com/gemini/answer/17094296)
 
 Google's documented personal-account migration is now active: Gems became read-only on 2026-11-17 and are scheduled for removal on 2026-12-17. For an adult personal Google Account, use a Gemini Skill instead of creating a new Gem.
 
