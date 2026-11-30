@@ -1,8 +1,10 @@
 # Cursor and file-based agents
 
-Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
 
 ## Recommended install
+
+To run a skill only on request, set `disable-model-invocation: true` in its `SKILL.md` frontmatter. In chat, type `/` followed by the skill name to invoke it. [Cursor skill settings](https://cursor.com/docs/skills)
 
 1. Clone or download this repository into a private workspace. Keep personal data in an ignored `user-data/` folder, never in the public repository.
 2. Copy the Open Wayfinder skill folders you want into `.agents/skills/` or `.cursor/skills/`, or keep them where they are and explicitly ask Agent to read the relevant `SKILL.md`.
