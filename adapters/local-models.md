@@ -1,6 +1,6 @@
 # Local model setup
 
-Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
 
 ## Basic install
 
@@ -11,6 +11,8 @@ Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
 5. If the model has no reliable file tool, paste only the context you want it to use and copy approved updates back manually.
 
 ## Read/write, memory and MCP
+
+For an OAuth 2.1 MCP tool, an administrator registers the server and each user authorizes their own account. Complete the authorization in the same browser session that started it. A server listing alone establishes neither a personal connection nor write access. [Open WebUI MCP](https://docs.openwebui.com/features/extensibility/mcp/)
 
 Ollama supports tool calling on compatible models, but model quality determines whether calls are formed correctly. Open WebUI supplies built-in memory and persistent Notes when enabled; with native function calling, a capable model can search, create and update Notes. Treat that as a host database, not as an automatic write to your Markdown vault.
 
