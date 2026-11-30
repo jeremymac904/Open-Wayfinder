@@ -1,6 +1,6 @@
 # ChatGPT setup
 
-Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
 
 ## Basic install
 
@@ -23,6 +23,10 @@ ChatGPT apps can search, sync, display interactive interfaces or perform actions
 Before depending on a connector, test one permitted read, one authorized reversible write, a read-back, and revocation. Do not use private coaching data for the test.
 
 ## Scheduling and memory limits
+
+Work supports triggers for incoming Gmail, Slack channel messages and GitHub pull requests on eligible Plus, Pro, Business, Enterprise, Edu and Healthcare accounts. Free, Go and FedRAMP lack these triggers. Enterprise, Edu and Healthcare require admin enablement. [Task eligibility](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+
+For a shared dashboard, Space pages can update from connected apps. OpenAI announced global rollout to Plus users aged 18+ on November 20. Each viewer needs permission and an eligible signed-in account with Space access. Public links are unavailable. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
 Scheduled tasks can be recurring or event-triggered where eligible, but a task created in a Project cannot access files uploaded to or stored in that Project. Active-task limits and event support vary by plan. A Project upload is context, not automatically a live writable vault.
 
