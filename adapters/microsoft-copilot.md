@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot setup
 
-Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
 
 ## Basic install
 
@@ -9,6 +9,8 @@ Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
 3. Keep private coaching records outside shared Microsoft 365 locations unless you intentionally choose and control that storage.
 
 ## Connectors, agents and write actions
+
+Agent Builder can embed up to 20 uploaded files. People who can use the agent can receive answers drawn from those files. Information Barriers do not protect embedded files. Before sharing a team assistant, review its audience and the extract rights on labeled content. [Embedded files](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-details) · [Sensitivity labels](https://learn.microsoft.com/en-gb/plugins/agent-builder-add-knowledge)
 
 Microsoft will retire legacy Power Platform scheduled prompts on December 31, 2026. To keep a briefing running, recreate its prompt and cadence as a scheduled task in Copilot before that date. Preview-era prompts may only appear in Power Automate. Licensed users can have 10 active schedules and 50 total. Prior results remain in Copilot chat history. [Microsoft migration guidance](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)
 
