@@ -1,8 +1,10 @@
 # Claude setup
 
-Targeted documentation check: 2026-11-27. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
 
 ## Basic install
+
+A Project accepts files up to 30 MB each. A chat accepts up to 20 files at 500 MB each. For an illustrated manual, keep each PDF at 100 pages or fewer if Claude needs to see the diagrams. At 101–1,000 pages it extracts text only. [Upload limits](https://support.claude.com/en/articles/8241126-upload-files-to-claude)
 
 1. Create a Project or start a conversation. Projects are documented for all plans; Free accounts are currently limited to five.
 2. Put the [coach persona](../persona/PERSONA.md) in Project instructions or the conversation.
