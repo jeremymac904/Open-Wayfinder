@@ -1,8 +1,10 @@
 # Microsoft 365 Copilot setup
 
-Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-12-02. Previous full review: 2026-11-18.
 
 ## Basic install
+
+For a US enterprise budget, Microsoft lists the Copilot add-on at $30 per user per month with annual payment. Microsoft 365 apps are separate, and some advanced features incur usage charges. [US enterprise pricing](https://www.microsoft.com/en-us/copilot/pricing/enterprise)
 
 1. Start a conversation and provide [the coach persona](../persona/PERSONA.md), asking for one setup question at a time.
 2. For work, use the [business assistant builder](../skills/business-assistant-builder/SKILL.md) and follow your organization's information-handling rules.
