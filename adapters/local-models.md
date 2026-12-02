@@ -1,8 +1,10 @@
 # Local model setup
 
-Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-12-02. Previous full review: 2026-11-18.
 
 ## Basic install
+
+Before loading a long profile or tool history, run `ollama ps` and check the active model’s `CONTEXT` and `PROCESSOR` columns. Ollama recommends at least 64,000 tokens for long-context agent work. A larger context requires more memory, and the default depends on available VRAM. [Ollama context length](https://docs.ollama.com/context-length)
 
 1. Choose a local model runtime and host. A practical documented combination is Ollama for inference plus Open WebUI for the interface, memory, Notes and tool connections.
 2. Load the [coach persona](../persona/PERSONA.md) as a system instruction or durable workspace instruction.
