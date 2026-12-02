@@ -1,8 +1,10 @@
-# Cursor and file-based agents
+# Grok Build (formerly Cursor) and file-based agents
 
-Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-12-02. Previous full review: 2026-11-18.
 
 ## Recommended install
+
+Look for **Grok Build** when opening the coding app. The November 30 rename preserves existing IDE sessions and third-party model support. The redesigned Agents Window is in open beta. Premium lists cloud agents and automations at $30/month, with third-party model usage billed separately. [Release announcement](https://grok.com/news/cursor-is-now-grok-build) · [Pricing](https://grok.com/pricing)
 
 To run a skill only on request, set `disable-model-invocation: true` in its `SKILL.md` frontmatter. In chat, type `/` followed by the skill name to invoke it. [Cursor skill settings](https://cursor.com/docs/skills)
 
