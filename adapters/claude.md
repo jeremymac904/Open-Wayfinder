@@ -1,8 +1,10 @@
 # Claude setup
 
-Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-12-02. Previous full review: 2026-11-18.
 
 ## Basic install
+
+For a shared team assistant, use a classic project. The new Projects beta cannot be shared. It is rolling out to Pro, Max and Ultra, with owner-controlled access on Team and Enterprise. Cloud threads use project files, repositories and memory, and parallel threads draw faster on plan usage. [Projects and beta availability](https://support.claude.com/en/articles/9517075-what-are-projects)
 
 A Project accepts files up to 30 MB each. A chat accepts up to 20 files at 500 MB each. For an illustrated manual, keep each PDF at 100 pages or fewer if Claude needs to see the diagrams. At 101–1,000 pages it extracts text only. [Upload limits](https://support.claude.com/en/articles/8241126-upload-files-to-claude)
 
