@@ -1,6 +1,6 @@
 # ChatGPT setup
 
-Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
+Targeted documentation check: 2026-12-02. Previous full review: 2026-11-18.
 
 ## Basic install
 
@@ -11,6 +11,8 @@ Targeted documentation check: 2026-11-30. Previous full review: 2026-11-18.
 5. For business, use the [business assistant builder](../skills/business-assistant-builder/SKILL.md) in a separate Project or conversation.
 
 ## Existing custom GPTs
+
+Before requesting extra permissions, check three things in the workspace that owns the GPT: plugins are enabled, the GPT is published, and you are its creator or a workspace admin. Built-in migration does not require permission to upload plugins or custom MCP servers. [Migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)
 
 Before migrating a custom GPT, publish any edits you want to keep. Migration locks the original for editing. Standard Chat cannot execute scripts bundled in the replacement plugin, even when it can read its reference files. If your assistant generates files, check a sample output before switching. [OpenAI migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)
 
